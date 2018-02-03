@@ -9,6 +9,9 @@ Ao trabalhar com o flexbox, precisa de pensar em termos de dois eixos — o eixo
 # Livraria Bootstrap 4
 Bootstrap é um web framework front-end de código-fonte aberto para a concepção de websites e aplicações web. Ele contém HTML e CSS baseado em modelos de design para a tipografia, formulários, botões de navegação e outros componentes de interface, bem como extensões JavaScript opcionais.
  
+# JQuery
+Query é uma biblioteca de funções JavaScript que interage com o HTML, desenvolvida para simplificar os scripts interpretados no navegador do cliente
+
 # Fichas
 
 ## Ficha 1
